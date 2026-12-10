@@ -6,7 +6,6 @@
 
 ![CI](https://github.com/checkmata/devsecops-pipeline/actions/workflows/ci.yml/badge.svg)
 ![Security](https://github.com/checkmata/devsecops-pipeline/actions/workflows/security.yml/badge.svg)
-[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=YOUR_PROJECT_KEY&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=YOUR_PROJECT_KEY)
 
 ---
 
